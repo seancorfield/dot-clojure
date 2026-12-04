@@ -2,7 +2,7 @@
 
 ;; see https://github.com/seancorfield/dot-clojure
 {:mvn/repos {"sonatype" {:url "https://oss.sonatype.org/content/repositories/snapshots/"}}
- :deps {org.clojure/clojure {:mvn/version "1.13.0-alpha11"}}
+ :deps {org.clojure/clojure {:mvn/version "1.13.0-alpha12"}}
  :aliases
  {;; clojure -X:deps:this help/dir :ns my.project.core
   :this {:deps {this/project {:local/root "."}}}
@@ -43,7 +43,7 @@
 
   ;; linting:
   ;; - see https://github.com/NoahTheDuke/splint
-  :splint {:extra-deps {io.github.noahtheduke/splint {:mvn/version "1.25.0"}}
+  :splint {:extra-deps {io.github.noahtheduke/splint {:mvn/version "1.26.0"}}
            :main-opts ["-m" "noahtheduke.splint"]}
   ;; - see https://github.com/athos/clj-check
   :check {:extra-deps {io.github.athos/clj-check
@@ -114,6 +114,6 @@
   :1.9 {:override-deps {org.clojure/clojure {:mvn/version "1.9.0"}}}
   :1.10 {:override-deps {org.clojure/clojure {:mvn/version "1.10.3"}}}
   :1.11 {:override-deps {org.clojure/clojure {:mvn/version "1.11.4"}}}
-  :1.12 {:override-deps {org.clojure/clojure {:mvn/version "1.12.7"}}}
-  ;; latest 1.13 is 1.13.0-alpha11:
-  :1.13 {:override-deps {org.clojure/clojure {:mvn/version "1.13.0-alpha11"}}}}}
+  :1.12 {:override-deps {org.clojure/clojure {:mvn/version "1.12.8"}}}
+  ;; latest 1.13 is 1.13.0-alpha12:
+  :1.13 {:override-deps {org.clojure/clojure {:mvn/version "1.13.0-alpha12"}}}}}

@@ -5,11 +5,11 @@ my `deps.edn` file providing useful `clj` aliases drawn from a variety of projec
 It is published to GitHub so I can keep all my computers sync'd up -- and to 
 provide a range of examples that folks new to the Clojure CLI might find helpful.
 
-**The default Clojure version in use here is 1.13.0-alpha11!**
+**The default Clojure version in use here is 1.13.0-alpha12!**
 
 **I highly recommend ensuring you have [the latest Clojure CLI](https://clojure.org/releases/tools) installed!**
 
-> The latest Clojure CLI was 1.12.7.1681 (November 18th, 2026) when I last updated this file.
+> The latest Clojure CLI was 1.12.8.1686 (December 3rd, 2026) when I last updated this file.
 
 Since the release of the [Clojure CLI REPL](https://github.com/clojure/clojure-cli.repl), 
 my `.cljconf/org.clojure` folder is also here, containing my personal configuration 
@@ -111,8 +111,8 @@ There are aliases to pull in and start various REPL-related tools:
 * `:classes` -- adds the `classes` folder to your classpath to pick up compiled code (e.g., see https://clojure.org/guides/dev_startup_time)
 
 There are aliases to pull in specific versions of Clojure:
-* `:1.13` -- Clojure 1.13.0-alpha11 -- see [changes to Clojure in the 1.13 Alpha releases](https://clojure.org/releases/devchangelog#_release_1_13_x)
-* `:1.12` -- Clojure 1.12.7 -- see [changes to Clojure in version 1.12.7](https://github.com/clojure/clojure/blob/master/changes.md)
+* `:1.13` -- Clojure 1.13.0-alpha12 -- see [changes to Clojure in the 1.13 Alpha releases](https://clojure.org/releases/devchangelog#_release_1_13_x)
+* `:1.12` -- Clojure 1.12.8 -- see [changes to Clojure in version 1.12.8](https://github.com/clojure/clojure/blob/master/changes.md)
 * `:1.11` -- Clojure 1.11.4
 * `:1.10` -- Clojure 1.10.3
 * `:1.9` -- Clojure 1.9.0
@@ -125,7 +125,7 @@ To work with the Polylith command-line tool:
   * `clojure -M:poly create component name:user` -- create a `user` component in a Polylith workspace,
   * `clojure -M:poly test :dev` -- run tests in the `dev` project context, in a Polylith workspace.
 
-> Note: the _EXPERIMENTAL_ `:add-libs` alias has been removed -- use the [`clojure.repl.deps`](https://clojure.github.io/clojure/clojure.repl-api.html#clojure.repl.deps) functions in Clojure 1.12.0 or later instead!
+> Note: the _EXPERIMENTAL_ `:add-libs` alias has been removed -- use the [`clojure.repl.deps`](https://clojure.github.io/clojure/clojure.repl-api.html#clojure.repl.deps) functions in Clojure 1.12 or later instead!
 
 ## My Clojure CLI REPL Setup
 
