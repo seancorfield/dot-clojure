@@ -1,8 +1,7 @@
 ;; copyright (c) 2018-2026 sean corfield, all rights reserved
 
 ;; see https://github.com/seancorfield/dot-clojure
-{:mvn/repos {"sonatype" {:url "https://oss.sonatype.org/content/repositories/snapshots/"}}
- :deps {org.clojure/clojure {:mvn/version "1.13.0-alpha12"}}
+{:deps {org.clojure/clojure {:mvn/version "1.13.0-alpha12"}}
  :aliases
  {;; clojure -X:deps:this help/dir :ns my.project.core
   :this {:deps {this/project {:local/root "."}}}
