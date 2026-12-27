@@ -1,1 +1,5 @@
-{:lib io.github.seancorfield/deps-new, :coord {:git/tag "v0.16.0", :git/sha "bac3a23"}}
+{:lib io.github.seancorfield/deps-new,
+ :coord
+ {:git/tag "v0.18.0-alpha3",
+  :git/sha "bb937ba8ed9365720c81b1c2e75e4df3b86b4066",
+  :git/url "https://github.com/seancorfield/deps-new.git"}}

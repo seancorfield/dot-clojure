@@ -1,1 +1,1 @@
-{:lib io.github.clj-holmes/clj-watson, :coord {:git/tag "v6.1.0", :git/sha "be98e4d"}}
+{:lib io.github.clj-holmes/clj-watson, :coord {:git/tag "v6.2.0", :git/sha "c0dcdf3"}}
