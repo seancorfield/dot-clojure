@@ -81,12 +81,12 @@
   ;; - see also .cljconf/org.clojure/clojure-cli.repl in this repo for
   ;;   additional setup and dependencies!
   ;; - clojure cli repl aliases:
-  :repl   {:extra-deps {io.github.clojure/clojure-cli.repl-server {:mvn/version "0.2.3"}}
+  :repl   {:extra-deps {io.github.clojure/clojure-cli.repl-server {:mvn/version "0.3.0"}}
            :main-opts ["-m" "clojure-cli.repl.server" "repl"]}
-  :serve  {:extra-deps {io.github.clojure/clojure-cli.repl-server {:mvn/version "0.2.3"}}
+  :serve  {:extra-deps {io.github.clojure/clojure-cli.repl-server {:mvn/version "0.3.0"}}
            :main-opts ["-m" "clojure-cli.repl.server"]}
   :attach {:replace-paths []
-           :replace-deps {io.github.clojure/clojure-cli.repl-client {:mvn/version "0.2.3"}}
+           :replace-deps {io.github.clojure/clojure-cli.repl-client {:mvn/version "0.3.0"}}
            :jvm-opts ["--enable-native-access=ALL-UNNAMED"]
            :main-opts ["-m" "clojure-cli.repl.client"]}
 

@@ -50,7 +50,7 @@
           (catch Throwable _))
         (apply log*-fn logger level more)))))
 
-(defn install! []
+(defn install []
   ;; if Portal and clojure.tools.logging are both present,
   ;; cause all (successful) logging to also be tap>'d:
   (try

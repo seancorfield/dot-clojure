@@ -1,16 +1,17 @@
 {:auto-require [[clojure.repl.deps :refer [add-lib]]
                 [dev.uptime :refer [uptime]]]
  :bracket-pairs true
+ :caught-hook dev.hooks/caught-hook
  :doc-at-cursor "M-d"
  :echo-editor-code false
  :eval-form-at-cursor "M-e"
+ :eval-hook dev.hooks/eval-hook
  :follow-editor-ns true
  :history :project
- :init dev.setup/install!
+ :init dev.setup/install
  :inspect "M-i"
  :keybindings dev.keybindings/install
- :middleware [dev.heap/middleware
-              dev.timing/middleware
+ :middleware [dev.middleware/middleware
               ^:optional cider.nrepl/cider-middleware
               ^:optional org.corfield.rephrase.nrepl/middleware
               ;; add the following setting to ~/.config/nrepl/nrepl.edn
@@ -36,6 +37,6 @@
  ;; :paredit/wrap-set unused
  :paredit/wrap-vector "M-S"
  ;; note: portal middleware overrides the print hook:
- :print-hook dev.hooks/pprint-values
- :prompt dev.full-width-prompt/prompt
- :warn-on-reflection true}
+ :print-hook dev.hooks/print-hook
+ :prompt dev.prompt/prompt
+ :warn-on-reflection true  }

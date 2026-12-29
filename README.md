@@ -9,7 +9,7 @@ provide a range of examples that folks new to the Clojure CLI might find helpful
 
 **I highly recommend ensuring you have [the latest Clojure CLI](https://clojure.org/releases/tools) installed!**
 
-> The latest Clojure CLI was 1.12.8.1686 (December 3rd, 2026) when I last updated this file.
+> The latest Clojure CLI was 1.12.8.1691 (December 29th, 2026) when I last updated this file. _Note: there are a couple of important, known bugs in the .1691 release so you might want to stay on .1686 for now!_
 
 Since the release of the [Clojure CLI REPL](https://github.com/clojure/clojure-cli.repl), 
 my `.cljconf/org.clojure` folder is also here, containing my personal configuration 
@@ -131,7 +131,7 @@ To work with the Polylith command-line tool:
 
 The `dev.uptime/uptime` function is auto-required into every namespace, and shows you how long your REPL has been running, in a human-readable format.
 
-The `dev.portal/install!` function is configured as `:init` and wires up logging libraries to `tap>` log messages into Portal:
+The `dev.portal/install` function is configured as `:init` and wires up logging libraries to `tap>` log messages into Portal:
 
 * If both Portal and `org.clojure/tools.logging` are on the classpath, it patches `tools.logging` to also `tap>` every log message in a format that Portal understands and can display (usually with the ability to go to the file/line listed in the log entry).
 * If both Portal and `com.github.seancorfield/logging4j2` are on the classpath, it patches `logging4j2` to also `tap>` every log message in a format that Portal understands and can display (usually with the ability to go to the file/line listed in the log entry).

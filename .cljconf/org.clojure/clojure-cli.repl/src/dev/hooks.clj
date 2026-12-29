@@ -1,6 +1,13 @@
-(ns dev.hooks
-  (:require [clojure.pprint :as pprint]))
+(ns dev.hooks)
 
-(defn pprint-values [_default-print]
+(defn eval-hook [default-eval]
+  (fn [form]
+    (default-eval form)))
+
+(defn print-hook [default-print]
   (fn [value writer _options]
-    (pprint/pprint value writer)))
+    (default-print value writer)))
+
+(defn caught-hook [default-caught]
+  (fn [throwable]
+    (default-caught throwable)))
