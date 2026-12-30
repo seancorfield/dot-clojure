@@ -7,4 +7,4 @@
   ;; Example: a command that inserts `tap->` at the cursor, on C-t
   (input/add-command reader "insert-tap->"
                      (fn [] (.write (.getBuffer reader) "tap->"))
-                     {:key "C-t"}))
+                     {:key "C-x t"}))
