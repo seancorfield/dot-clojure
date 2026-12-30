@@ -2,6 +2,7 @@
                 [dev.uptime :refer [uptime]]]
  :bracket-pairs true
  :caught-hook dev.hooks/caught-hook
+ :client-port 7762
  :doc-at-cursor "M-d"
  :echo-editor-code false
  :eval-form-at-cursor "M-e"
@@ -34,9 +35,9 @@
  :paredit/split "M-s"
  :paredit/wrap-list "M-P"
  :paredit/wrap-map "M-C"
- ;; :paredit/wrap-set unused
+ ;; :paredit/wrap-set defaults to C-x #
  :paredit/wrap-vector "M-S"
  ;; note: portal middleware overrides the print hook:
  :print-hook dev.hooks/print-hook
  :prompt dev.prompt/prompt
- :warn-on-reflection true  }
+ :warn-on-reflection true}
