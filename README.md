@@ -134,7 +134,7 @@ The `dev.uptime/uptime` function is auto-required into every namespace, and show
 The `dev.portal/install` function is configured as `:init` and wires up logging libraries to `tap>` log messages into Portal:
 
 * If both Portal and `org.clojure/tools.logging` are on the classpath, it patches `tools.logging` to also `tap>` every log message in a format that Portal understands and can display (usually with the ability to go to the file/line listed in the log entry).
-* If both Portal and `com.github.seancorfield/logging4j2` are on the classpath, it patches `logging4j2` to also `tap>` every log message in a format that Portal understands and can display (usually with the ability to go to the file/line listed in the log entry).
+* If both Portal and `org.corfield/logging4j2` are on the classpath, it patches `logging4j2` to also `tap>` every log message in a format that Portal understands and can display (usually with the ability to go to the file/line listed in the log entry).
 
 # License
 
